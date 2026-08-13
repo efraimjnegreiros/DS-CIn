@@ -1,0 +1,31 @@
+Inicio
+--> Efraim José Negreiros dos Santos
+--> Técnico em Desenvolvimento de Sistemas - IFPE (2023-2025)
+--> Estudante de Sistemas de Informação - CIn/UFPE (2026-momento)
+--> Áreas de Interesse: Engenharia de Software/Ciência de Dados/Inteligência Artificial
+--> Email: efraimjnegreiross@gmail.com 
+
+Sobre
+Desde o curso técnico integrado ao ensino médio, sempre tive interesse na engenharia de software,
+na matemática, na inteligência artificial e na ciência de dados.
+Habilidades téecnicas:
+--> JS 
+--> Python
+--> SQL
+ 
+interesses em tecnologia
+--> Ciência de Dados
+--> IOT 
+--> Inteligência Artificial 
+
+
+objetivos profissionais
+--> Atuar com Engenharia de Software; 
+--> Crescer em iteligência artificial, agentes de IA, ciência de dados e IOT
+
+Portifolio
+--> Desenvolvimento de um sistema de gestão empresarial:
+https://www.inoutsistema.com.br/
+
+--> Desenvolvimento de um sistema de gestão para o abrigo Cristo Redentor:
+https://medicamentosreactproducao-2.onrender.com/login
