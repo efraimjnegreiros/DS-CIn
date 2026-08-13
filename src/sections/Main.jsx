@@ -36,7 +36,7 @@ export default function Main() {
         <a href="mailto:efraimjnegreiross@gmail.com" 
         className="hero-email" 
         style={{color:"#fff", textDecoration: "none"}}>
-          ✉️ efraimjnegreiross@gmail.com
+          Email: efraimjnegreiross@gmail.com
         </a>
       </div>
     </section>
